@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\sewaOto.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\LuckleeRental.Form1.resources
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\sewaOto.Properties.Resources.resources
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\sewaOto.csproj.GenerateResource.cache
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\sewaOto.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\sewaOto\sewaOto\bin\Debug\sewaOto.exe.config
+C:\Users\User\source\repos\sewaOto\sewaOto\bin\Debug\sewaOto.exe
+C:\Users\User\source\repos\sewaOto\sewaOto\bin\Debug\sewaOto.pdb
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\sewaOto.exe
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\sewaOto.pdb
+C:\Users\User\source\repos\sewaOto\sewaOto\obj\Debug\sewaOto.exe.config

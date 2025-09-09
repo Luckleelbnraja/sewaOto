@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\sewaOto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|c:\\users\\user\\source\\repos\\sewaoto\\sewaoto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|solutionrelative:sewaoto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|C:\\Users\\User\\source\\repos\\sewaOto\\sewaoto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|solutionrelative:sewaoto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|c:\\users\\user\\source\\repos\\sewaoto\\sewaoto\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|solutionrelative:sewaoto\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|c:\\users\\user\\source\\repos\\sewaoto\\sewaoto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA01882B-094C-4B9D-9ED2-75208289971B}|sewaOto\\sewaOto.csproj|solutionrelative:sewaoto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Program.cs",
+              "RelativeDocumentMoniker": "sewaOto\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Program.cs",
+              "RelativeToolTip": "sewaOto\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T11:18:30.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "sewaOto\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Form1.Designer.cs",
+              "RelativeToolTip": "sewaOto\\Form1.Designer.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAYwAsBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T10:47:15.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Form1.cs",
+              "RelativeDocumentMoniker": "sewaOto\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Form1.cs",
+              "RelativeToolTip": "sewaOto\\Form1.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwBIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:51:52.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Form1.cs",
+              "RelativeDocumentMoniker": "sewaOto\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\sewaOto\\sewaOto\\Form1.cs [Design]",
+              "RelativeToolTip": "sewaOto\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:41:47.372Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
